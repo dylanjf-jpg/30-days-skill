@@ -1,6 +1,26 @@
+# Secrets / API keys
 .env
 .env.*
 !.env.example
+*.pem
+*.key
+*.p12
+secrets*
+*credentials*
+*cookies*
+*.cookie
+
+# Local databases and caches (library index, run caches)
+*.db
+*.db-*
+*.sqlite
+*.sqlite3
+*.sqlite-*
+last-run.json
+last-report.json
+.cache/
+
+# Python / OS / build
 __pycache__/
 *.pyc
 .DS_Store
